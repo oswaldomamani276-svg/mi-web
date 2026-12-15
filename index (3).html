@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sigma | Analista estadístico de riesgos financieros</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzUxZTdjZSIgZD0iTTEgMTdsMTAtNnYyM0wxIDQwem0xNC02IDEwLTZ2MjNsLTEwIDZ6TTI5IDVsMTAtNXYyMmwtMTAgNnoiLz48L3N2Zz4K">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;font:1rem/1.55 Arial,sans-serif;color:#394863;--blue:#2056e9;--ink:#0b2044}.wrap{width:min(1140px,88%);margin:auto}.bar,.brand,nav,.btn,button,h2,h3,i,.badge,li,.tags,.consent{display:flex;align-items:center}.bar{justify-content:space-between;height:82px}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{background:none;border:0;gap:8px}nav{gap:38px;font-weight:500;color:var(--ink)}nav a:hover,footer button:hover,dialog a,em,h3 svg{color:var(--blue)}.brand{font-size:1.85rem;letter-spacing:-1.5px;font-weight:750;color:var(--ink);gap:10px}.btn{background:var(--blue);color:white;font-weight:600;justify-content:center;gap:10px;border-radius:9px;padding:12px 22px;width:fit-content;transition:.2s}.btn:hover{background:#123cbf}.mobile{display:none}
+#vacante{background:linear-gradient(110deg,#f4f8ff 10%,#eaf3ff 60%,#dceaff);overflow:hidden}.hero{display:grid;grid-template-columns:59% 41%;align-items:center;padding:60px 0;position:relative}.badge{font-size:.89rem;color:#086945;gap:9px;background:#d9f5e9;border-radius:24px;width:fit-content;padding:5px 14px;font-weight:bold}.badge:before{content:"";border-radius:50%;width:8px;height:8px;background:#0eaa70}h1,h2,h3{color:var(--ink);margin:0}h1{font-size:clamp(2rem,4.65vw,3.78rem);line-height:1.09;letter-spacing:-.052em;margin:20px 0}em{font-style:normal}.hero p{font-size:1.18rem;max-width:490px;margin:0 0 28px}.hero .btn{padding:15px 26px}.chart{width:114%;margin-left:-7%;transform:translateY(12px)}
+.details{display:grid;grid-template-columns:1.32fr 1fr;gap:7%;padding:56px 0 76px;align-items:start}h2{font-size:1.69rem;letter-spacing:-.035em;gap:14px;line-height:1.25}i{width:44px;height:44px;background:#eaf1ff;color:var(--blue);justify-content:center;border-radius:12px}i svg{width:26px;height:26px}ul{padding:0 0 32px;margin:24px 0 32px;border-bottom:1px solid #e1e7f0}li{align-items:flex-start;gap:14px;margin-top:15px;font-size:1.065rem}li svg{flex:none;color:var(--blue);background:#eaf2ff;width:20px;height:20px;border-radius:50%;padding:3px;stroke-width:3;margin-top:3px}.tags{flex-wrap:wrap;gap:10px;margin-top:22px}.tags span{background:#f2f6fc;padding:7px 14px;border-radius:18px}
+#postular,dialog{border:1px solid #dce4f0;border-radius:18px;box-shadow:0 9px 32px #132e650c;padding:32px}label{display:block;font-size:.94rem;font-weight:600;color:var(--ink);margin:20px 0}input,.drop{font:400 1rem Arial;width:100%;padding:14px;border-radius:8px;border:1px solid #ccd5e2;margin-top:7px}input::placeholder{color:#758299}.drop{display:grid;justify-items:center;text-align:center;gap:6px;background:#f6f9ff;border:1px dashed #81a5f5;position:relative;color:var(--blue);overflow-wrap:anywhere;cursor:pointer}.drop input{position:absolute;inset:0;height:100%;opacity:0;margin:0;cursor:pointer}.drop:focus-within{outline:2px solid blue}small{color:#52637e}.consent{align-items:start;gap:10px;font-size:.88rem;font-weight:400}.consent input{width:17px;height:17px;flex:none;margin:2px 0}form .btn{width:100%}[role=alert]{color:#a32a20}[role=status]{margin-top:26px}#empresa{background:#f2f7ff;padding:58px 0}.about{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:30px}h3{gap:10px;margin:10px 0}dialog{width:min(90%,550px);overflow-wrap:anywhere}dialog::backdrop{background:#09235377}dialog button{float:right}dialog h2{margin-bottom:20px}dialog a{text-decoration:underline}
+@media(max-width:900px){.wrap{width:91%}.details{gap:4%;grid-template-columns:1.1fr 1fr}#postular{padding:22px}nav{gap:20px}.hero p{font-size:1.05rem}}
+@media(max-width:760px){.bar{height:70px}.mobile{display:flex;padding:5px}.brand{font-size:1.45rem;gap:6px}.brand img{width:26px}nav{display:none}nav.show{display:grid;position:absolute;top:70px;left:0;z-index:3;background:white;width:100%;padding:22px 5%;box-shadow:0 10px 20px #1231}.bar .btn{margin-left:auto;margin-right:10px;font-size:.875rem;padding:10px 13px}.hero,.details,.about{display:block}.hero{padding:36px 0 0}h1{font-size:clamp(1.85rem,8.55vw,3rem)}.chart{display:block;width:80%;max-width:345px;margin:0 auto}.details{padding:36px 0}h2{font-size:1.45rem}li{font-size:1rem}#postular{margin-top:36px;padding:21px}.about div{margin-top:26px}#empresa{padding:38px 0}footer{font-size:.9rem}}
+dialog a.btn{color:white;text-decoration:none}
+body{--ink:#0b213c;--blue:#006f62;--mint:#54ecd0;--dark:#061527;background:#f7f9fc;font-family:Inter,"Segoe UI",Arial,sans-serif}
+.wrap{width:min(1180px,87%)}header,#vacante,#empresa{background:var(--dark);color:white}header{position:relative;z-index:5;border-bottom:1px solid #ffffff1a}header .bar{height:80px}header .brand,nav{color:white}nav{font-size:.965rem;color:#d1dce8}nav a{transition:color .2s}nav a:hover{color:var(--mint)}.brand{letter-spacing:-.05em}.btn,.secondary{border-radius:10px;transition:transform .25s,background .25s,box-shadow .25s}.btn:hover{background:#005a50;transform:translateY(-2px);box-shadow:0 7px 18px #004c4420}header .btn,.hero .btn{background:var(--mint);color:#03252c}header .btn:hover,.hero .btn:hover{background:#8bffe7;box-shadow:0 6px 26px #40fdd527}header .btn{font-size:.94rem;padding:11px 22px}
+#vacante{background:radial-gradient(ellipse 48% 86% at 80% 55%,#0a3650 0%,#08233e 45%,transparent 100%),var(--dark)}
+.hero{display:block;padding:clamp(64px,5.7vw,94px) 0}.intro{position:relative;z-index:2;width:56%;animation:in .75s ease-out both}.badge{background:#0e323a;color:#74fada;border:1px solid #3ee6c43b;letter-spacing:.02em;font-weight:500;padding:5px 14px}.badge:before{background:#55f4cb;box-shadow:0 0 0 4px #55f4cb19}
+h1{font-size:clamp(2.1rem,4.48vw,3.85rem);letter-spacing:-.054em;line-height:1.1;color:white;margin:23px 0 21px}em{color:var(--mint);background:linear-gradient(98deg,#55ecd1,#8feeff);background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#bdcddd;max-width:510px;line-height:1.6;font-size:1.15rem;margin-bottom:32px}.actions{display:flex;align-items:center;gap:14px}.hero .btn,.secondary{font-weight:600;padding:14px 24px}.secondary{border:1px solid #ffffff50;padding:13px 23px}.secondary:hover{background:#ffffff10;transform:translateY(-2px)}
+.art{position:absolute;right:-9%;width:62%;top:50%;transform:translateY(-50%);animation:fade 1.2s both}.art canvas{width:100%;display:block;mask-image:radial-gradient(ellipse 58% 55%,black 48%,transparent 94%)}.art button{position:absolute;right:15%;bottom:7%;color:#cfedff;background:#081d3285;border:1px solid #ffffff44;padding:9px;border-radius:50%}.art button:hover{background:#154463}
+.details{padding:62px 0 76px;grid-template-columns:1.28fr 1fr;gap:8%}h2{font-size:1.8rem;letter-spacing:-.04em}i,li svg{background:#d9f6ef;color:#00796b}i{width:48px;height:48px;border-radius:14px}li{line-height:1.6;margin-top:18px}li svg{margin-top:4px}ul{margin-top:26px}.tags span{font-size:.94rem;border:1px solid #dae3ed;color:#263f59;background:white;transition:.24s}.tags span:hover{background:#e0f9f4;transform:translateY(-2px);border-color:#96dfd0}
+#postular,dialog{background:white;padding:34px;border-radius:21px;box-shadow:0 12px 45px #0b27480b}#postular h2{font-size:1.65rem}.privacy{display:flex;gap:6px;align-items:center;font-size:.9rem;margin:7px 0 25px;color:#57687b}.privacy svg{color:var(--blue)}.field{display:block;position:relative;margin-top:7px}.field svg{width:19px;position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#718298}.field input{margin:0;padding-left:43px}input{accent-color:var(--blue);transition:.2s}input:focus,.drop:focus-within{outline:3px solid #00ac961f;border-color:#009384}.drop{border-color:#58b8ae;background:#f4fcfb;padding:19px;transition:.24s}.drop:hover{background:#e5faf6}form .btn{padding:15px}form .btn:disabled{opacity:.7;cursor:wait}
+#empresa{padding:68px 0;background:linear-gradient(115deg,#061527,#0a2941);color:#c2d2e1}#empresa h2,#empresa h3,#empresa strong{color:white}#empresa svg{color:var(--mint)}.about{gap:4%;margin-top:36px;line-height:1.75}.about>div+div{border-left:1px solid #ffffff27;padding-left:10%}.about h3{margin:0 0 14px;font-size:1.25rem}.boss{display:flex;align-items:center;gap:12px;margin-bottom:12px}.boss b{border-radius:50%;background:#174454;color:var(--mint);font-size:.95rem;padding:7px 9px}.boss h3{margin:0}footer button{font-size:.93rem}dialog[open]{animation:in .3s both}
+@keyframes in{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}.appear.visible{animation:in .55s ease-out both}.appear.visible:nth-child(2){animation-delay:.06s}.appear.visible:nth-child(3){animation-delay:.12s}
+@media(max-width:1000px){.wrap{width:90%}.details{gap:5%;grid-template-columns:1.12fr 1fr}#postular{padding:23px}.hero p{font-size:1.05rem}.about{gap:3%}.about>div+div{padding-left:7%}}
+@media(max-width:760px){header .bar{height:70px}header .btn{padding:10px 14px;font-size:.875rem}nav.show{background:#0a2039;color:white}.hero{padding:40px 0 0}.intro{width:100%}h1{font-size:clamp(1.8rem,8.8vw,3.4rem);margin:18px 0}.hero p{margin-bottom:22px}.hero .btn,.secondary{font-size:.92rem;padding:13px 16px}.secondary{padding:12px 15px}.actions{gap:10px}.art{position:relative;transform:none;right:auto;width:110%;margin:-2% -5% -4%}.art button{right:6%;bottom:12%}.details{padding:38px 0 50px}h2,#postular h2{font-size:1.47rem}i{width:41px;height:41px}li{margin-top:14px}#postular{padding:22px 18px}.privacy{font-size:.86rem}.about>div+div{padding:23px 0 0;border:0;border-top:1px solid #ffffff25}.about .boss{margin-top:0}#empresa{padding:42px 0}.about{margin-top:22px}footer button{font-size:.84rem;padding:0}footer .brand{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.art button{display:none}}
+
+.admin{display:flex;align-items:center;gap:7px;font-size:.9rem}#postular .btn{width:100%;text-align:center}#postular>p:not(.privacy){margin:25px 0}
+
+nav{gap:22px} .sigma-selection{padding:64px 0;background:#f3f7fc;border-top:1px solid #dfe7f3}.sigma-selection h2{display:block;font-size:clamp(1.7rem,3vw,2.35rem);letter-spacing:-.035em;margin:8px 0 12px}.sigma-selection .eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.13em;color:#2056e9;text-transform:uppercase}.sigma-selection .lead{max-width:780px;margin:0 0 28px}.schedule{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:30px}.schedule article,.rules{padding:22px;background:white;border:1px solid #dce6f3;border-radius:16px;box-shadow:0 6px 24px #0b204408}.schedule time{display:block;color:#2056e9;font-size:1.7rem;font-weight:800;letter-spacing:-.04em}.schedule small{display:block;color:#667792;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;margin:4px 0 14px}.schedule h3{display:block;font-size:1rem;margin-bottom:7px}.schedule p{margin:0;font-size:.9rem}.rules{display:grid;grid-template-columns:1fr 1fr;gap:30px}.rules h3{display:block;margin:0 0 14px}.rules p{margin:8px 0}.rules table{border-collapse:collapse;width:100%;font-size:.95rem}.rules th,.rules td{padding:10px 4px;text-align:left;border-bottom:1px solid #dce6f3}.rules td:last-child,.rules th:last-child{text-align:right}.rules .btn{margin-top:18px}.sigma-note{font-size:.86rem;color:#52617a;margin-top:17px}@media(max-width:850px){.schedule{grid-template-columns:repeat(2,1fr)}.rules{grid-template-columns:1fr}}@media(max-width:470px){.schedule{grid-template-columns:1fr}.sigma-selection{padding:38px 0}.schedule article,.rules{padding:18px}}
+</style></head><body><header>
+<div class="wrap bar">
+<a href="#" class="brand">
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzUxZTdjZSIgZD0iTTEgMTdsMTAtNnYyM0wxIDQwem0xNC02IDEwLTZ2MjNsLTEwIDZ6TTI5IDVsMTAtNXYyMmwtMTAgNnoiLz48L3N2Zz4K" width="35" alt=""/>Sigma</a>
+<nav class="">
+<a href="#vacante">Vacante</a>
+<a href="#perfil">Perfil requerido</a>
+<a href="#bases">Bases y cronograma</a>
+<a href="#empresa">Nuestra empresa</a>
+</nav>
+<a class="btn" href="https://sigma-talento-oswaldo.breathtakingaloes32.chatgpt.site/#postular">Postular ahora</a>
+<button class="mobile" aria-label="Menú" aria-expanded="false">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true">
+<path d="M4 5h16">
+</path>
+<path d="M4 12h16">
+</path>
+<path d="M4 19h16">
+</path>
+</svg>
+</button>
+</div>
+</header>
+<main>
+<section id="vacante">
+<div class="wrap hero">
+<div class="intro">
+<span class="badge">Vacante abierta</span>
+<h1>Analista estadístico<br/>
+<em>de riesgos financieros</em>
+</h1>
+<p>Analiza indicadores, estima probabilidades y ayuda a nuestro equipo a tomar decisiones financieras con datos.</p>
+<div class="actions">
+<a class="btn" href="https://sigma-talento-oswaldo.breathtakingaloes32.chatgpt.site/#postular">
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true">
+<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+</path>
+<path d="M14 2v5a1 1 0 0 0 1 1h5">
+</path>
+<path d="M10 9H8">
+</path>
+<path d="M16 13H8">
+</path>
+<path d="M16 17H8">
+</path>
+</svg>Enviar mi CV</a>
+<a class="secondary" href="#perfil">Ver requisitos</a>
+<a class="secondary" href="#bases">Ver bases</a>
+</div>
+</div>
+<div class="art">
+<canvas width="1520" height="1000" aria-hidden="true">
+</canvas>
+<button aria-label="Pausar animación">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true">
+<rect x="14" y="3" width="5" height="18" rx="1">
+</rect>
+<rect x="5" y="3" width="5" height="18" rx="1">
+</rect>
+</svg>
+</button>
+</div>
+</div>
+</section>
+<div class="wrap details">
+<section id="perfil">
+<h2>
+<i>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap" aria-hidden="true">
+<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z">
+</path>
+<path d="M22 10v6">
+</path>
+<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5">
+</path>
+</svg>
+</i>Perfil profesional</h2>
+<ul>
+<li>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>Estudiante de últimos ciclos o bachiller en Ingeniería Estadística.</li>
+<li>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>Conocimientos de estadística inferencial y probabilidades.</li>
+<li>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>Manejo de Excel avanzado, R o Python.</li>
+<li>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>Conocimientos básicos de análisis financiero.</li>
+<li>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true">
+<path d="M20 6 9 17l-5-5">
+</path>
+</svg>Capacidad para interpretar indicadores y elaborar informes.</li>
+</ul>
+<h2>
+<i>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+</path>
+<path d="M16 3.128a4 4 0 0 1 0 7.744">
+</path>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87">
+</path>
+<circle cx="9" cy="7" r="4">
+</circle>
+</svg>
+</i>Habilidades blandas</h2>
+<div class="tags">
+<span>Pensamiento analítico</span>
+<span>Responsabilidad</span>
+<span>Ética profesional</span>
+<span>Toma de decisiones</span>
+<span>Trabajo bajo presión</span>
+</div>
+</section>
+<section id="postular">
+<h2>Postula a la vacante</h2>
+<p class="privacy">
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock-keyhole" aria-hidden="true">
+<circle cx="12" cy="16" r="1">
+</circle>
+<rect x="3" y="10" width="18" height="12" rx="2">
+</rect>
+<path d="M7 10V7a5 5 0 0 1 10 0v3">
+</path>
+</svg> La recepción y revisión de expedientes se gestiona en el formulario de Sigma.</p>
+<p>Prepara tu CV documentado en PDF de hasta 5 MB. En el formulario de Sigma, completa tu nombre y correo, adjunta el archivo y confirma el envío.</p>
+<a class="btn" href="https://sigma-talento-oswaldo.breathtakingaloes32.chatgpt.site/#postular">Abrir formulario de Sigma</a>
+</section>
+</div>
+<section id="bases" class="sigma-selection"><div class="wrap"><span class="eyebrow">Proceso de selección · Diciembre 2026</span><h2>Bases y cronograma de postulación</h2><p class="lead">Convocatoria para Analista estadístico de riesgos financieros. Consulta los requisitos, prepara tu CV documentado y participa en las etapas de evaluación.</p><div class="schedule">
+<article><time datetime="2026-12-15">15 DIC</time><small>Etapa 01</small><h3>Recepción de CV documentados</h3><p>Registro y envío del expediente en PDF.</p></article>
+<article><time datetime="2026-12-16">16 DIC</time><small>Etapa 02</small><h3>Evaluación curricular</h3><p>Revisión de requisitos y documentación de sustento.</p></article>
+<article><time datetime="2026-12-17">17 DIC</time><small>Etapa 03</small><h3>Prueba técnica y entrevistas</h3><p>Evaluación de conocimientos y competencias.</p></article>
+<article><time datetime="2026-12-22">22 DIC</time><small>Etapa 04</small><h3>Resultados finales</h3><p>Comunicación del resultado del proceso de selección.</p></article></div>
+<div class="rules"><div><h3>Documentación para postular</h3><p>Presenta un CV documentado en un único archivo PDF de hasta 5 MB, con los datos de contacto, constancias de estudios y certificados que sustenten las competencias declaradas.</p><p>Completa el formulario de Sigma, adjunta el expediente y comprueba la confirmación de recepción. No incluyas documentos o datos personales que no sean necesarios para acreditar el perfil.</p><a class="btn" href="https://sigma-talento-oswaldo.breathtakingaloes32.chatgpt.site/#postular">Enviar CV documentado</a></div><div><h3>Cuadro de calificación propuesto</h3><table><thead><tr><th>Evaluación</th><th>Puntos</th></tr></thead><tbody><tr><td>Evaluación curricular</td><td>20</td></tr><tr><td>Prueba técnica</td><td>50</td></tr><tr><td>Entrevista</td><td>30</td></tr><tr><th>Total</th><th>100</th></tr></tbody></table><p><strong>Puntaje mínimo propuesto: 70/100.</strong></p></div></div><p class="sigma-note">Las bases de evaluación son una propuesta sujeta a aprobación por el responsable de la convocatoria.</p></div></section>
+<section id="empresa">
+<div class="wrap">
+<h2>Nuestra empresa</h2>
+<div class="about">
+<div>
+<h3>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target" aria-hidden="true">
+<circle cx="12" cy="12" r="10">
+</circle>
+<circle cx="12" cy="12" r="6">
+</circle>
+<circle cx="12" cy="12" r="2">
+</circle>
+</svg>Misión</h3>Aplicar la estadística para detectar riesgos financieros y explicar sus posibles efectos con claridad y rigor.</div>
+<div>
+<h3>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye" aria-hidden="true">
+<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0">
+</path>
+<circle cx="12" cy="12" r="3">
+</circle>
+</svg>Visión</h3>Ser un referente en el Perú por el uso ético de los datos en la gestión de riesgos financieros.</div>
+<div>
+<div class="boss">
+<b>OM</b>
+<h3>Jefe de área</h3>
+</div>
+<strong>Oswaldo Federico Mamani Rafael</strong>
+<br/>Ingeniero Estadístico e Informático<br/>Riesgos financieros · Sigma</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap bar">
+<a href="#" class="brand">
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzUxZTdjZSIgZD0iTTEgMTdsMTAtNnYyM0wxIDQwem0xNC02IDEwLTZ2MjNsLTEwIDZ6TTI5IDVsMTAtNXYyMmwtMTAgNnoiLz48L3N2Zz4K" width="30" alt=""/>Sigma</a>
+<a class="admin" href="https://sigma-talento-oswaldo.breathtakingaloes32.chatgpt.site/?postulaciones=1">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock-keyhole" aria-hidden="true">
+<circle cx="12" cy="16" r="1">
+</circle>
+<rect x="3" y="10" width="18" height="12" rx="2">
+</rect>
+<path d="M7 10V7a5 5 0 0 1 10 0v3">
+</path>
+</svg>Revisar postulaciones</a>
+</footer><script>const canvas = { current: document.querySelector('canvas') }, saved = { current: [0, 0, 0] };
+function animate(paused) {
+    const el = canvas.current, c = el.getContext('2d');
+    c.setTransform(2, 0, 0, 2, 0, 0);
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    let frame = 0, last = -100, visible = true, t = saved.current[0], dx = 0, dy = 0, x0 = saved.current[1], y0 = saved.current[2];
+    const move = (e) => { const b = el.getBoundingClientRect(); dx = (e.clientX - b.left) / b.width - .5; dy = (e.clientY - b.top) / b.height - .5; };
+    const reset = () => { dx = dy = 0; };
+    const draw = () => {
+        c.clearRect(0, 0, 760, 500);
+        c.lineWidth = .65;
+        c.strokeStyle = '#71bffa25';
+        c.beginPath();
+        for (let x = 0; x < 780; x += 60) {
+            c.moveTo(x, 0);
+            c.lineTo(x, 500);
+        }
+        for (let y = 0; y < 510; y += 60) {
+            c.moveTo(0, y);
+            c.lineTo(760, y);
+        }
+        c.stroke();
+        for (let x = 60; x < 750; x += 120)
+            for (let y = 60; y < 480; y += 120) {
+                c.fillStyle = '#96dfff77';
+                c.fillRect(x - 3, y, 7, 1);
+                c.fillRect(x, y - 3, 1, 7);
+            }
+        const grad = c.createLinearGradient(100, 0, 730, 0);
+        grad.addColorStop(0, '#2378e8');
+        grad.addColorStop(.34, '#40baff');
+        grad.addColorStop(.62, '#49ffe2');
+        grad.addColorStop(1, '#0887de');
+        const point = (x, z) => {
+            const u = x + z * 1.2 + x0 * 22;
+            const hill = (a, b, w, d) => Math.exp(-(((x - a) / w) ** 2 + ((z - b) / d) ** 2));
+            const h = 192 * hill(490 + 18 * Math.sin(t), 31, 92, 22) + 98 * hill(236, 43 + 4 * Math.cos(t), 96, 24) + 72 * hill(616, 65, 140, 22);
+            const v = 229 + z * 2.8 - .067 * x - h + 13 * Math.sin(.018 * x + .07 * z + t) + 8 * Math.sin(x * .027 - z * .09 - t) + y0 * (z - 44) * .5;
+            return [u, v];
+        };
+        for (let z = 0; z <= 90; z++) {
+            const pts = [];
+            for (let x = -112; x <= 770; x += 7)
+                pts.push(point(x, z));
+            c.beginPath();
+            pts.forEach(([x, y]) => c.lineTo(x, y));
+            c.globalAlpha = .24;
+            c.fillStyle = '#041731';
+            c.lineTo(920, 530);
+            c.lineTo(-130, 530);
+            c.fill();
+            c.beginPath();
+            pts.forEach(([x, y]) => c.lineTo(x, y));
+            c.globalAlpha = .22 + .36 * Math.sin(z * .033);
+            c.strokeStyle = grad;
+            c.lineWidth = z % 6 === 0 ? 1.25 : .65;
+            c.stroke();
+            c.fillStyle = grad;
+            c.globalAlpha = .85;
+            if (z % 2 === 0)
+                pts.forEach(([x, y]) => { c.fillRect(x - 1, y - 1, 1.9, 1.9); });
+        }
+        c.globalAlpha = 1;
+        [[218, 42], [364, 56], [490, 31], [602, 64]].forEach(([a, b], i) => {
+            const [x, y] = point(a, b);
+            c.strokeStyle = '#75ffed88';
+            c.lineWidth = 1;
+            c.beginPath();
+            c.moveTo(x, y);
+            c.lineTo(x, y - 58);
+            c.stroke();
+            c.fillStyle = '#89ffed';
+            c.fillRect(x - 2, y - 60, 4, 4);
+            const glow = c.createRadialGradient(x, y, 0, x, y, 29);
+            glow.addColorStop(0, '#57ffeecc');
+            glow.addColorStop(1, '#43fff000');
+            c.fillStyle = glow;
+            c.fillRect(x - 29, y - 29, 58, 58);
+            c.beginPath();
+            c.arc(x, y, 10 + 3 * Math.sin(t * 3 + i), 0, 7);
+            c.stroke();
+            c.fillStyle = 'white';
+            c.beginPath();
+            c.arc(x, y, 4, 0, 7);
+            c.fill();
+        });
+    };
+    const loop = (now) => {
+        if (!visible || paused || motion.matches)
+            return;
+        if (now - last > 40) {
+            t += Math.min(now - last, 60) * .00068;
+            last = now;
+            x0 += (dx - x0) * .09;
+            y0 += (dy - y0) * .09;
+            draw();
+        }
+        frame = requestAnimationFrame(loop);
+    };
+    const start = () => { cancelAnimationFrame(frame); draw(); loop(performance.now()); };
+    const watcher = new IntersectionObserver(([item]) => { visible = item.isIntersecting; start(); });
+    watcher.observe(el);
+    motion.addEventListener('change', start);
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerleave', reset);
+    start();
+    return () => { saved.current = [t, x0, y0]; cancelAnimationFrame(frame); watcher.disconnect(); motion.removeEventListener('change', start); el.removeEventListener('pointermove', move); el.removeEventListener('pointerleave', reset); };
+}
+let paused = false, stop = animate(false);
+const button = document.querySelector('.art button');
+button.onclick = () => { stop(); paused = !paused; button.innerHTML = paused ? '<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg>' : '<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg>'; button.setAttribute('aria-label', paused ? 'Reproducir animación' : 'Pausar animación'); stop = animate(paused); };
+const nav = document.querySelector('nav'), menu = document.querySelector('.mobile');
+function toggle(open) { nav.classList.toggle('show', open); menu.setAttribute('aria-expanded', String(open)); menu.innerHTML = open ? '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>' : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>'; }
+menu.onclick = () => toggle(!nav.classList.contains('show'));
+document.querySelectorAll('header a').forEach(a => a.onclick = () => toggle(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape')
+    toggle(false); });
+const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) {
+    e.target.classList.add('visible');
+    io.unobserve(e.target);
+} }));
+document.querySelectorAll('.about>div,.tags,li,#postular').forEach(el => { el.classList.add('appear'); io.observe(el); });
+</script></body><!--
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+</html>
